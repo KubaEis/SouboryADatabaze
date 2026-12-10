@@ -28,8 +28,7 @@ public class ManagerZakazniku {
                     "id INT PRIMARY KEY AUTO_INCREMENT, " +
                     "jmeno VARCHAR(100), prijmeni VARCHAR(100), mesto VARCHAR(100), zeme VARCHAR(100), email VARCHAR(150))");
 
-            PreparedStatement pstmt = conn.prepareStatement(
-                    "INSERT INTO zakaznici (jmeno, prijmeni, mesto, zeme, email) VALUES (?, ?, ?, ?, ?)");
+            PreparedStatement pstmt = conn.prepareStatement("INSERT INTO zakaznici (jmeno, prijmeni, mesto, zeme, email) VALUES (?, ?, ?, ?, ?)");
 
             br.readLine();
             String line;
